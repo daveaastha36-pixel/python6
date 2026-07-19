@@ -1,2 +1,0 @@
-# python6
-ASSIGNMENT6
